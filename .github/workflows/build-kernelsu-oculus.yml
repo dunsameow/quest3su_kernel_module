@@ -449,7 +449,7 @@ jobs:
         run: |
           set -euxo pipefail
           cd kernelsu
-          source ./github/scripts/setup-rust-build.sh aarch64-linux-android 26
+          source .github/scripts/setup-rust-build.sh aarch64-linux-android 26
           cargo build --target aarch64-linux-android --release --manifest-path userspace/ksud/Cargo.toml
 
       - name: Verify embedded kernelsu.ko
